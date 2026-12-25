@@ -1,0 +1,17 @@
+{
+  "name": "biq-agent-skills",
+  "owner": {
+    "name": "GJL Digital Investments, LLC",
+    "url": "https://www.blockchainiq.co"
+  },
+  "plugins": [
+    {
+      "name": "biq-agent-skills",
+      "source": "./",
+      "description": "Blockchain IQ skills for agents: free connector, pay-per-call x402, API credits, subscriber connector."
+    }
+  ],
+  "metadata": {
+    "description": "Blockchain IQ skills for AI agents: blockchain data, analytics and research through the free connector, pay-per-call x402, API credits and the subscriber connector."
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "name": "biq-agent-skills",
+  "displayName": "Blockchain IQ Agent Skills",
+  "version": "0.1.0",
+  "description": "Skills that teach an AI agent to use Blockchain IQ blockchain data, analytics and research: the free connector, pay-per-call x402 resources, prepaid API credits and the subscriber connector.",
+  "author": { "name": "GJL Digital Investments, LLC", "url": "https://www.blockchainiq.co" },
+  "homepage": "https://www.blockchainiq.co/agents",
+  "repository": "https://github.com/jgmale123/biq-agent-skills",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://www.blockchainiq.co/privacy",
+  "keywords": ["blockchain", "analytics", "research", "x402", "mcp", "agent-skills"]
+}
